@@ -252,7 +252,6 @@ export default function HeroCanvas() {
         tip.style.opacity = "0";
         return;
       }
-      const secRect = section.getBoundingClientRect();
       const item = steps[hit];
       tip.innerHTML = "";
       const b = document.createElement("b");
@@ -320,7 +319,7 @@ export default function HeroCanvas() {
       section.removeEventListener("click", onClick);
       removeEventListener("resize", resize);
     };
-  }, []);
+  }, [steps]);
   return <><canvas ref={canvasRef} className="hero-canvas" role="button" tabIndex={0} aria-label="Replay the seven reflection steps" onKeyDown={(e) => {
     if (e.key === "Enter" || e.key === " ") {
       e.preventDefault();
