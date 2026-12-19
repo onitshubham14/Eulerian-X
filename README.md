@@ -40,7 +40,7 @@ npm run build
 npm start
 ```
 
-The production server defaults to [http://127.0.0.1:4173](http://127.0.0.1:4173). Use the same browser and address to return to saved data.
+The production server defaults to [http://127.0.0.1:4173](https://eularianview.vercel.app/). Use the same browser and address to return to saved data.
 
 <a id="walkthrough"></a>
 ## 🔎 Try the demo
