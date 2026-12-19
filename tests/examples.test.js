@@ -1,0 +1,20 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import {parseImport,findings,storyMarkdown,localAnswer} from '../src/engine.js';
+const load=name=>parseImport(readFileSync(new URL('../public/datasets/'+name,import.meta.url),'utf8'),name,false);
+test('public samples parse and calculations exclude missing or private entries',()=>{
+ const activity=load('wellness.csv');
+ assert.equal(activity.length,31);
+ assert.equal(localAnswer('sleep',activity).ids.length,25);
+ assert.match(localAnswer('steps',activity).text,/12117/);
+ const expenses=load('diary-expenses.csv');
+ assert.match(localAnswer('budget',expenses).text,/576 old pence/);
+ expenses[2].private=true;
+ assert.match(storyMarkdown(expenses,1661),/156 old pence/);
+ assert.doesNotMatch(storyMarkdown(expenses,1661),/Hat|420 old pence/);
+ assert.equal(findings([...load('journal.txt'),...load('diary-calendar.ics')]).find(i=>i.id==='journal').ids.length,6);
+ assert.equal(load('calendar.ics').length,10);
+ assert.equal(findings(load('project-log.md'))[0].ids.length,56);
+ assert.match(findings(load('retrospective.md'))[0].title,/933/);
+});

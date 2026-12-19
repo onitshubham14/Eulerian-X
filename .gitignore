@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.env
+*.log
+.video-tools/
+docs/demo/*.mp4
+__pycache__/

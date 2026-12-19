@@ -1,0 +1,3 @@
+2022-04-01: GitHub availability review • 7:07 UTC • 5h 32m. Codespaces creation and startup failed as expired credentials depleted available capacity. GitHub added earlier alerts for low pool levels.
+2022-04-14: GitHub availability review • 20:35 UTC • 4h 53m. GitHub reported that the investigation was still open. The April report did not establish the contributing factors.
+2022-04-25: GitHub availability review • 8:59 UTC • 5h 8m. GitHub Packages experienced database pressure. An early CPU alert did not page responders. The team identified a performance issue in manifest creation.

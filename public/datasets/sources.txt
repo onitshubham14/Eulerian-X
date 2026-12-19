@@ -1,0 +1,23 @@
+Elurian public examples
+
+These independent samples have different dates and subjects. They do not describe the app user. Suggestions are experiments based on limited records. Privacy controls apply to individual records. When a fact occurs in more than one file, mark each copy private.
+
+Journal, calendar and spending
+https://www.gutenberg.org/ebooks/4200
+Samuel Pepys, The Diary of Samuel Pepys, January 1–30, 1661 (year normalized from 1660–61). journal.txt contains 30 dated passages with whitespace flattened. diary-calendar.ics and diary-expenses.csv are transcriptions from the January 4, 7 and 28 entries, not independent records. The latter lists a tankard surcharge, money left for cake, and a hat. One shilling was 12 old pence. This is a partial historical ledger, not a contemporary household budget.
+
+Activity and sleep
+https://github.com/health-hacks/datasets/tree/master/fitbit-mturk/various-participants/fitabase-data-4-12-16-to-5-12-16
+wellness.csv joins dailyActivity_merged.csv and sleepDay_merged.csv for the first participant by participant ID and UTC timestamp. Only steps and minutes asleep retained. Six missing sleep records remain blank. This sample cannot establish annual trends or medical needs.
+
+Public calendar
+https://www.gov.uk/bank-holidays/england-and-wales.ics
+calendar.ics retains 2022 events. Contains public sector information licensed under the Open Government Licence v3.0 https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
+
+Project log
+https://nodejs.org/dist/index.json
+project-log.md contains 2022 releases with version, V8, npm, LTS where recorded and release links. Sorted by date.
+
+Retrospective
+https://github.blog/news-insights/company-news/github-availability-report-april-2022/
+retrospective.md summarizes three April incidents. Times and durations are transcribed from GitHub's report. Descriptions are paraphrases. The April 14 investigation was open at publication.
